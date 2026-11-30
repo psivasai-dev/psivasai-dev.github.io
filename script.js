@@ -58,49 +58,4 @@
 
     sections.forEach((section) => sectionObserver.observe(section));
   }
-  // Custom cursor halo on desktop only; native touch behavior remains unchanged.
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  if (finePointer && !reduceMotion) {
-    const halo = document.createElement('span');
-    const core = document.createElement('span');
-    halo.className = 'pointer-halo';
-    core.className = 'pointer-core';
-    halo.setAttribute('aria-hidden', 'true');
-    core.setAttribute('aria-hidden', 'true');
-    document.body.append(halo, core);
-    document.body.classList.add('has-custom-pointer');
-
-    let pointerX = -100;
-    let pointerY = -100;
-    let haloX = pointerX;
-    let haloY = pointerY;
-    let frame = 0;
-
-    const renderPointer = () => {
-      haloX += (pointerX - haloX) * 0.22;
-      haloY += (pointerY - haloY) * 0.22;
-      halo.style.transform = 'translate(' + haloX + 'px,' + haloY + 'px) translate(-50%,-50%)';
-      core.style.transform = 'translate(' + pointerX + 'px,' + pointerY + 'px) translate(-50%,-50%)';
-      if (Math.abs(pointerX - haloX) > 0.2 || Math.abs(pointerY - haloY) > 0.2) {
-        frame = window.requestAnimationFrame(renderPointer);
-      } else {
-        frame = 0;
-      }
-    };
-
-    window.addEventListener('pointermove', (event) => {
-      pointerX = event.clientX;
-      pointerY = event.clientY;
-      document.body.classList.add('pointer-ready');
-      if (!frame) frame = window.requestAnimationFrame(renderPointer);
-    }, { passive: true });
-
-    document.querySelectorAll('a, button, .skill-card, .project, .education-card').forEach((target) => {
-      target.addEventListener('pointerenter', () => document.body.classList.add('pointer-hover'));
-      target.addEventListener('pointerleave', () => document.body.classList.remove('pointer-hover'));
-    });
-
-    document.addEventListener('pointerleave', () => document.body.classList.remove('pointer-ready'));
-    document.addEventListener('pointerenter', () => document.body.classList.add('pointer-ready'));
-  }
 })();
