@@ -15,3 +15,64 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;min-height:0;padding:85px 0}.hero-aside{display:grid;grid-template-columns:1fr 1fr;gap:15px;border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.hero-aside .aside-block{margin:0}.about-layout{gap:35px}.section-top{grid-template-columns:120px 1fr}.project{grid-template-columns:45px 1fr 135px}.skill-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.wrap{width:calc(100% - 36px)}.nav-inner{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--bg);padding:20px 18px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{padding:70px 0 62px}.hero h1{font-size:clamp(3.3rem,16vw,5.2rem)}.hero-intro{font-size:.94rem}.hero-aside{grid-template-columns:1fr 1fr}.section{padding:62px 0}.section-top{grid-template-columns:1fr;gap:10px;margin-bottom:25px}.section-index{padding:0}.about-layout{grid-template-columns:1fr;gap:28px}.fact{grid-template-columns:110px 1fr}.skill-grid{grid-template-columns:1fr 1fr}.skill-card{padding:17px;min-height:165px}.project{grid-template-columns:28px 1fr;gap:12px;padding:22px 0}.project-link{grid-column:2;justify-self:start}.project h3{font-size:1.25rem}.experience-item{grid-template-columns:1fr;gap:8px}.education-grid{grid-template-columns:1fr}.contact-panel{grid-template-columns:1fr;padding:25px;gap:20px}.contact-actions{min-width:0}.footer{flex-direction:column;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+
+/* Consistent, restrained interaction states */
+:where(a,button){-webkit-tap-highlight-color:transparent}
+:where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.nav-links a:not(.nav-cta){position:relative}
+.nav-links a:not(.nav-cta)::after{content:'';position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--accent);transition:right .24s ease}
+.nav-links a:not(.nav-cta):hover::after,.nav-links a:not(.nav-cta).active::after{right:0}
+.wordmark{transition:color .22s ease,letter-spacing .22s ease}
+.wordmark:hover{color:var(--accent);letter-spacing:-.025em}
+.nav-cta{transition:border-color .22s ease,background .22s ease,color .22s ease!important}
+.nav-cta:hover{background:var(--accent);color:var(--accent-ink)!important}
+.button{position:relative;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease,background .24s ease,border-color .24s ease}
+.button:hover{transform:translateY(-4px);box-shadow:0 10px 25px #c5f36a22}
+.button:active{transform:translateY(-1px) scale(.985)}
+.button span{transition:transform .24s ease}
+.button:hover span{transform:translate(4px,-2px)}
+.skill-card{position:relative;isolation:isolate;overflow:hidden;transition:background .28s ease,border-color .28s ease,transform .28s ease,box-shadow .28s ease}
+.skill-card::before{content:'';position:absolute;z-index:-1;left:0;right:100%;top:0;height:2px;background:var(--accent);transition:right .3s ease}
+.skill-card:hover{background:linear-gradient(145deg,#18201a,var(--surface));border-color:#56663b;transform:translateY(-5px);box-shadow:0 14px 30px #0003}
+.skill-card:hover::before{right:0}
+.skill-card h3{transition:color .22s ease,transform .22s ease}
+.skill-card:hover h3{color:var(--accent);transform:translateX(3px)}
+.skill-number{transition:letter-spacing .25s ease}
+.skill-card:hover .skill-number{letter-spacing:.18em}
+.project{position:relative;transition:padding .25s ease,background .25s ease,border-color .25s ease}
+.project::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transform-origin:center;transition:transform .25s ease}
+.project:hover::before{transform:scaleY(1)}
+.project:hover{background:#c5f36a08}
+.project h3{transition:color .22s ease,transform .22s ease}
+.project:hover h3{color:var(--accent);transform:translateX(3px)}
+.project-link{transition:color .2s ease,letter-spacing .2s ease}
+.project-link:hover{color:#e0ff9f;letter-spacing:.025em}
+.chip{transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease}
+.project:hover .chip{border-color:#65734a;color:#e4edda}
+.experience-item{transition:padding .25s ease,background .25s ease}
+.experience-item:hover{padding-left:12px;padding-right:12px;background:#ffffff04}
+.experience-item h3{transition:color .2s ease}
+.experience-item:hover h3{color:var(--accent)}
+.experience-date{transition:letter-spacing .2s ease}
+.experience-item:hover .experience-date{letter-spacing:.14em}
+.education-card{position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
+.education-card::after{content:'↗';position:absolute;right:18px;top:15px;color:var(--accent);opacity:0;transform:translate(-5px,5px);transition:opacity .22s ease,transform .22s ease}
+.education-card:hover{transform:translateY(-4px);border-color:#71834c;background:#172019;box-shadow:0 12px 28px #0003}
+.education-card:hover::after{opacity:1;transform:translate(0,0)}
+.education-card h3{transition:color .2s ease}
+.education-card:hover h3{color:var(--accent)}
+.fact{transition:padding .2s ease,background .2s ease}
+.fact:hover{padding-left:9px;background:#ffffff05}
+.fact strong a{transition:color .2s ease}
+.fact strong a:hover{color:var(--accent)}
+.contact-actions a{transition:padding .2s ease,color .2s ease,border-color .2s ease}
+.contact-actions a:hover{padding-left:8px;color:#17210b;border-color:#263718;opacity:1}
+.footer a{transition:color .2s ease,transform .2s ease}
+.footer a:hover{transform:translateY(-2px)}
+.hero-aside strong{transition:color .2s ease}
+.hero-aside:hover strong{color:var(--accent)}
+.availability:before{animation:availability-pulse 2.2s ease-out infinite}
+@keyframes availability-pulse{0%{box-shadow:0 0 0 0 #c5f36a55}70%{box-shadow:0 0 0 7px #c5f36a00}100%{box-shadow:0 0 0 0 #c5f36a00}}
+@media(hover:none){.skill-card:hover,.education-card:hover,.button:hover{transform:none;box-shadow:none}.experience-item:hover,.fact:hover{padding-left:0;padding-right:0}}
+@media(prefers-reduced-motion:reduce){.availability:before{animation:none!important}.skill-card,.education-card,.project,.experience-item,.button,.nav-links a::after{transition:none!important}}
