@@ -111,3 +111,16 @@
     will-change:auto;
   }
 }
+
+
+/* Desktop pointer halo and hover response */
+@media (hover:hover) and (pointer:fine) {
+  body.has-custom-pointer, body.has-custom-pointer a, body.has-custom-pointer button { cursor:none; }
+  .pointer-halo,.pointer-core { position:fixed;left:0;top:0;z-index:9999;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%); }
+  .pointer-halo { width:34px;height:34px;border:1px solid #c5f36a99;background:#c5f36a0a;transition:width .2s ease,height .2s ease,border-color .2s ease,background .2s ease,opacity .2s ease; }
+  .pointer-core { width:4px;height:4px;background:var(--accent);transition:opacity .15s ease; }
+  body.has-custom-pointer.pointer-ready .pointer-halo,body.has-custom-pointer.pointer-ready .pointer-core { opacity:1; }
+  body.has-custom-pointer.pointer-hover .pointer-halo { width:54px;height:54px;border-color:var(--accent);background:#c5f36a18; }
+}
+@media (hover:none),(pointer:coarse) { .pointer-halo,.pointer-core { display:none!important; } }
+@media (prefers-reduced-motion:reduce) { .pointer-halo,.pointer-core { display:none!important; } }
