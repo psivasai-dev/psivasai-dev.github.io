@@ -3,151 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08111f">
-  <meta name="description" content="Palla Siva Sai — Google Cloud, cloud operations and software development portfolio.">
-  <title>Palla Siva Sai | Cloud & Software Portfolio</title>
+  <meta name="theme-color" content="#0b0d0f">
+  <meta name="description" content="Palla Siva Sai — Google Cloud, cloud operations, cybersecurity and software development.">
+  <meta property="og:title" content="Palla Siva Sai — Cloud & Software">
+  <meta property="og:description" content="Cloud infrastructure, operations and software projects by Palla Siva Sai.">
+  <title>Palla Siva Sai — Cloud & Software</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#08111f;--panel:#101d30;--panel2:#14243a;--text:#edf4ff;--muted:#9aabc2;--line:#263851;--blue:#67b7ff;--cyan:#67e3d1;--max:1120px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 78% 5%,#123454 0,transparent 32%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-    .nav{position:sticky;top:0;z-index:5;background:#08111fdf;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.15rem}.brand span{color:var(--cyan)}.links{display:flex;gap:26px;color:var(--muted);font-size:.88rem}.links a:hover,.links a.active{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:9px}
-    .hero{padding:104px 0 88px;display:grid;grid-template-columns:1.4fr .8fr;gap:64px;align-items:center;min-height:610px}.eyebrow,.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}.hero h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.075em;margin:20px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:9px;background:var(--blue);color:#071321;font-weight:800;font-size:.9rem;border:1px solid var(--blue);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.alt{background:transparent;color:var(--text);border-color:var(--line)}.hero-card{border:1px solid #ffffff1a;background:linear-gradient(145deg,#152b43,#0d1929);border-radius:18px;padding:26px;box-shadow:0 25px 80px #0005;position:relative}.hero-card:before{content:"";position:absolute;inset:-1px;border-radius:18px;background:linear-gradient(135deg,#67b7ff55,transparent 40%,#67e3d133);z-index:-1}.terminal-top{display:flex;gap:7px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:20px}.dot{width:8px;height:8px;border-radius:50%;background:#53677f}.terminal-label{margin-left:auto;color:var(--muted);font: .7rem "DM Mono",monospace}.code-line{font: .82rem/2 "DM Mono",monospace;color:#c8d7e9}.code-line .key{color:var(--cyan)}.code-line .val{color:var(--blue)}.status{margin-top:18px;padding:12px;border-radius:9px;background:#67e3d111;color:var(--cyan);font-size:.78rem}
-    section{padding:72px 0;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.06em;margin:6px 0 0}.section-head p{color:var(--muted);max-width:430px;margin:0;font-size:.92rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel),#0d1929);border:1px solid var(--line);border-radius:14px;padding:22px}.card h3{margin:5px 0 8px;font-size:1.08rem}.card p{color:var(--muted);font-size:.9rem;margin:0}.icon{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:#67b7ff18;color:var(--blue);font-size:1.1rem;margin-bottom:16px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.tag{font: .7rem "DM Mono",monospace;color:#bdd0e6;background:#ffffff09;border:1px solid #ffffff12;border-radius:6px;padding:5px 8px}
-    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px}.about-copy{color:var(--muted)}.about-copy p{margin-top:0}.skill-list{display:grid;gap:14px}.skill-row{display:flex;justify-content:space-between;gap:18px;padding-bottom:12px;border-bottom:1px solid var(--line)}.skill-row strong{font-size:.9rem}.skill-row span{font-size:.84rem;color:var(--muted);text-align:right}
-    .project{display:flex;flex-direction:column;min-height:270px}.project .project-type{color:var(--cyan);font: .72rem "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}.project h3{font-size:1.25rem}.project p{flex:1}.project a{color:var(--blue);font-weight:700;font-size:.85rem;margin-top:18px}.timeline{display:grid;gap:16px}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:22px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.timeline-date{font: .75rem "DM Mono",monospace;color:var(--cyan)}.timeline-item h3{margin:0 0 4px}.timeline-item .sub{color:var(--muted);font-size:.85rem}.timeline-item p{color:var(--muted);margin:10px 0 0;font-size:.9rem}.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .contact{background:linear-gradient(120deg,#102842,#101d30);border:1px solid #31506c;border-radius:18px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:2rem;letter-spacing:-.05em;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;flex-direction:column;gap:10px;color:var(--blue);font-size:.9rem;white-space:nowrap}.footer{padding:28px 0;color:var(--muted);font-size:.78rem;display:flex;justify-content:space-between;gap:15px}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:78px 0 65px;min-height:auto}.hero-card{max-width:520px}.grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.contact{align-items:start;flex-direction:column}}
-    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 32px))}.links{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 22px;background:#08111f;border-bottom:1px solid var(--line);flex-direction:column;gap:13px}.links.open{display:flex}.menu{display:block}.hero h1{font-size:3.25rem}.grid,.edu{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px}.contact{padding:25px}.contact-links{white-space:normal}.footer{flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="nav"><div class="wrap navin">
-    <a class="brand" href="#home">SIVA<span>.</span></a>
-    <nav class="links" id="navlinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
-  </div></header>
-  <main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#home" aria-label="Palla Siva Sai home">PALLA SIVA SAI<b> /</b></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Contact ↗</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+    </div>
+  </header>
+  <main id="main">
     <div class="wrap hero" id="home">
-      <div>
-        <div class="eyebrow">Cloud • Infrastructure • Security</div>
-        <h1>Hi, I'm<br><span>Palla Siva Sai.</span></h1>
-        <p>MCA graduate focused on Google Cloud Platform, cloud operations and software development. I enjoy building, configuring and troubleshooting cloud resources, with a strong interest in secure and reliable infrastructure.</p>
-        <div class="actions">
-          <a class="btn" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-          <a class="btn alt" href="mailto:psairabel143@gmail.com">Get in touch</a>
+      <div class="reveal">
+        <div class="kicker">Cloud engineering · Infrastructure · Security</div>
+        <h1>Making cloud<br>work <em>reliably.</em></h1>
+        <p class="hero-intro">I'm Palla Siva Sai, an MCA graduate specialising in Cyber Security. I work across Google Cloud fundamentals, infrastructure configuration and software projects, with an interest in dependable cloud operations.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore selected work <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="mailto:psairabel143@gmail.com">Get in touch</a>
         </div>
       </div>
-      <aside class="hero-card" aria-label="Cloud engineer profile card">
-        <div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="terminal-label">siva_profile.json</span></div>
-        <div class="code-line">{</div>
-        <div class="code-line">&nbsp;&nbsp;<span class="key">"role"</span>: <span class="val">"Cloud Engineer"</span>,</div>
-        <div class="code-line">&nbsp;&nbsp;<span class="key">"focus"</span>: <span class="val">"Google Cloud"</span>,</div>
-        <div class="code-line">&nbsp;&nbsp;<span class="key">"location"</span>: <span class="val">"Hyderabad, IN"</span>,</div>
-        <div class="code-line">&nbsp;&nbsp;<span class="key">"interests"</span>: [</div>
-        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="val">"Cloud Operations"</span>,</div>
-        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="val">"Infrastructure"</span>,</div>
-        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="val">"Cybersecurity"</span></div>
-        <div class="code-line">&nbsp;&nbsp;]</div><div class="code-line">}</div>
-        <div class="status">● Open to cloud and software opportunities</div>
+      <aside class="hero-aside reveal">
+        <div><div class="meta">Based in</div><strong>Hyderabad, India</strong><div class="meta">Primary focus</div><strong>Google Cloud Platform</strong></div>
+        <div class="aside-block"><div class="meta">Interested in</div><strong>Cloud Engineer<br>Cloud Support<br>Cloud Operations</strong><span class="availability">Open to opportunities</span></div>
       </aside>
     </div>
 
-    <section id="about"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Building a foundation in the cloud.</h2></div><p>Curious by nature. Practical in approach. Focused on learning systems from the infrastructure up.</p></div>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>I am an MCA graduate specializing in Cyber Security, with practical exposure to Google Cloud Platform and software development. My cloud learning includes creating Compute Engine virtual machines, managing Cloud Storage, configuring IAM permissions and exploring VPC networking.</p>
-          <p>I have also worked with Cloud Run, Cloud SQL, Cloud Monitoring and Cloud Logging, alongside programming and web technologies. I am interested in cloud infrastructure management, deployment, security and technical support operations.</p>
-          <div class="tags"><span class="tag">Hyderabad, India</span><span class="tag">Cyber Security</span><span class="tag">Cloud & Dev</span></div>
+    <section class="section" id="about"><div class="wrap">
+      <div class="section-top reveal"><div class="section-index">01 / PROFILE</div><div><h2 class="section-title">A practical approach to<br>cloud and technology.</h2><p class="section-lead">An introduction to my background, the areas I've explored and the direction I'm building towards.</p></div></div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p>I am an MCA graduate specialising in Cyber Security, with practical exposure to Google Cloud Platform and software development. My hands-on learning has covered creating Compute Engine virtual machines, managing Cloud Storage, configuring IAM permissions and working with VPC networking concepts.</p>
+          <p>I have also explored Cloud Run deployment workflows, Cloud SQL connectivity, Cloud Monitoring and Cloud Logging. Alongside cloud technologies, I have built projects involving relational databases, Python and machine learning.</p>
+          <p>I'm looking to grow in cloud infrastructure, technical support and operations — contributing to environments where reliability, security and clear troubleshooting matter.</p>
         </div>
-        <div class="skill-list">
-          <div class="skill-row"><strong>Cloud platform</strong><span>Google Cloud Platform</span></div>
-          <div class="skill-row"><strong>Infrastructure</strong><span>Compute, Storage, VPC, IAM</span></div>
-          <div class="skill-row"><strong>Operations</strong><span>Monitoring, Logging, Troubleshooting</span></div>
-          <div class="skill-row"><strong>Development</strong><span>Python, JavaScript, SQL</span></div>
-          <div class="skill-row"><strong>Tools</strong><span>Git, GitHub, Postman, VS Code</span></div>
+        <div class="facts reveal">
+          <div class="fact"><span>Education</span><strong>MCA — Cyber Security</strong></div>
+          <div class="fact"><span>Cloud</span><strong>Google Cloud Platform</strong></div>
+          <div class="fact"><span>Programming</span><strong>Python · SQL · JavaScript</strong></div>
+          <div class="fact"><span>Based in</span><strong>Hyderabad, India</strong></div>
+          <div class="fact"><span>Profiles</span><strong><a href="https://github.com/pallasivasai" target="_blank" rel="noreferrer">GitHub ↗</a> · <a href="https://www.linkedin.com/in/pallasivasai/" target="_blank" rel="noreferrer">LinkedIn ↗</a></strong></div>
         </div>
       </div>
     </div></section>
 
-    <section id="skills"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">02 / Technical toolkit</div><h2>Skills & technologies.</h2></div><p>Tools and concepts I have used through hands-on learning, projects and internship experience.</p></div>
-      <div class="grid">
-        <article class="card"><div class="icon">☁</div><h3>Google Cloud Platform</h3><p>Compute Engine, Cloud Storage, IAM, VPC Networking, Cloud Run, Cloud SQL, BigQuery and Google Cloud Console.</p></article>
-        <article class="card"><div class="icon">⌘</div><h3>Cloud infrastructure</h3><p>Virtual machines, instance configuration, boot disks, storage management, subnets, IP addressing and firewall rules.</p></article>
-        <article class="card"><div class="icon">◉</div><h3>Cloud operations</h3><p>Cloud Monitoring, Cloud Logging, deployment workflows, access management, troubleshooting and cloud security concepts.</p></article>
-        <article class="card"><div class="icon">{ }</div><h3>Programming</h3><p>Python for scripting and machine learning project work; SQL for relational database design and operations.</p></article>
-        <article class="card"><div class="icon">▤</div><h3>Web technologies</h3><p>HTML, CSS and JavaScript for building responsive and interactive web experiences.</p></article>
-        <article class="card"><div class="icon">⌁</div><h3>Developer tools</h3><p>Git, GitHub, Postman and Visual Studio Code for development and collaboration workflows.</p></article>
+    <section class="section" id="skills"><div class="wrap">
+      <div class="section-top reveal"><div class="section-index">02 / EXPERTISE</div><div><h2 class="section-title">Tools I work with.</h2><p class="section-lead">Technologies and concepts developed through practical learning, internship exposure and project work.</p></div></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><span class="skill-number">01 — CLOUD</span><h3>Google Cloud Platform</h3><p>Compute Engine, Cloud Storage, IAM, VPC Networking, Cloud Run, Cloud SQL, BigQuery and Cloud Console.</p></article>
+        <article class="skill-card reveal"><span class="skill-number">02 — INFRASTRUCTURE</span><h3>Cloud infrastructure</h3><p>Virtual machines, instance configuration, boot disks, storage management, subnets, IP addressing and firewall rules.</p></article>
+        <article class="skill-card reveal"><span class="skill-number">03 — OPERATIONS</span><h3>Cloud operations</h3><p>Cloud Monitoring, Cloud Logging, application deployment, access management and troubleshooting concepts.</p></article>
+        <article class="skill-card reveal"><span class="skill-number">04 — DEVELOPMENT</span><h3>Programming & data</h3><p>Python, SQL, relational database design, triggers, stored procedures and transaction management.</p></article>
+        <article class="skill-card reveal"><span class="skill-number">05 — WEB</span><h3>Web technologies</h3><p>HTML, CSS and JavaScript for responsive web interfaces and application development.</p></article>
+        <article class="skill-card reveal"><span class="skill-number">06 — TOOLING</span><h3>Developer tools</h3><p>Git, GitHub, Postman and Visual Studio Code for development and collaboration.</p></article>
       </div>
     </div></section>
 
-    <section id="projects"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Projects that solve problems.</h2></div><p>A mix of database engineering and applied machine learning for cybersecurity.</p></div>
-      <div class="grid">
-        <article class="card project">
-          <div class="project-type">Database application</div><h3>BankEase</h3>
-          <p>Developed a banking web application for account management, fund transfers and transaction tracking across 1,000+ simulated transactions. Designed 10+ normalized relational tables and implemented triggers, stored procedures, transaction validation and reversal workflows.</p>
-          <div class="tags"><span class="tag">MySQL</span><span class="tag">SQL</span><span class="tag">ACID</span></div>
-          <a href="https://saibank.lovable.app/" target="_blank" rel="noreferrer">View project ↗</a>
+    <section class="section" id="projects"><div class="wrap">
+      <div class="section-top reveal"><div class="section-index">03 / SELECTED WORK</div><div><h2 class="section-title">Projects with a purpose.</h2><p class="section-lead">A selection of work across database systems and cybersecurity-focused machine learning.</p></div></div>
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project-no">01</div>
+          <div><h3>BankEase</h3><p>Developed a banking web application supporting account management, fund transfers and transaction tracking across 1,000+ simulated transactions. Designed a normalized database with 10+ relational tables and implemented SQL triggers, stored procedures, transaction validation and reversal workflows.</p><div class="project-stack"><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Database design</span><span class="chip">ACID transactions</span></div></div>
+          <a class="project-link" href="https://saibank.lovable.app/" target="_blank" rel="noreferrer">View project <span>↗</span></a>
         </article>
-        <article class="card project">
-          <div class="project-type">Cybersecurity / Machine learning</div><h3>NetShield</h3>
-          <p>Built a machine-learning-based DDoS detection project, reporting 99.82% classification accuracy. Evaluated Decision Tree, Random Forest, KNN, SVM, Gradient Boosting and Neural Network models, and developed a voting classifier.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">DDoS Detection</span></div>
-          <a href="https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks" target="_blank" rel="noreferrer">View source on GitHub ↗</a>
+        <article class="project reveal">
+          <div class="project-no">02</div>
+          <div><h3>NetShield — DDoS Detection</h3><p>Built a machine-learning-based DDoS detection project reporting 99.82% classification accuracy. Evaluated Decision Tree, Random Forest, KNN, SVM, Gradient Boosting and Neural Network models, and developed a voting classifier for network attack detection.</p><div class="project-stack"><span class="chip">Python</span><span class="chip">Machine learning</span><span class="chip">Cybersecurity</span><span class="chip">Network traffic</span></div></div>
+          <a class="project-link" href="https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
         </article>
       </div>
     </div></section>
 
-    <section id="experience"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">04 / Experience</div><h2>Learning by doing.</h2></div><p>Practical exposure to cloud resource setup, configuration and troubleshooting.</p></div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-date">INTERNSHIP</div>
-          <div><h3>Software Engineer Intern</h3><div class="sub">Abhyaz</div><p>Configured and managed Google Cloud resources using Compute Engine and Cloud Storage. Set up VM and storage resources, worked with IAM roles, VPC networking and firewall rules, and reviewed configurations and logging information while investigating issues.</p></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">HANDS-ON LEARNING</div>
-          <div><h3>Google Cloud Platform</h3><div class="sub">Google Cloud Skills Boost</div><p>Practiced creating Compute Engine instances and Cloud Storage buckets; explored IAM access controls, VPC networks, Cloud Run deployment workflows, Cloud SQL connectivity, Cloud Logging and Cloud Monitoring through Google Cloud learning activities.</p><a href="https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c" target="_blank" rel="noreferrer">View Skills Boost profile ↗</a></div>
-        </article>
+    <section class="section" id="experience"><div class="wrap">
+      <div class="section-top reveal"><div class="section-index">04 / EXPERIENCE</div><div><h2 class="section-title">Experience & practical learning.</h2><p class="section-lead">Cloud exposure through internship responsibilities and guided hands-on learning.</p></div></div>
+      <div class="experience-list">
+        <article class="experience-item reveal"><div class="experience-date">INTERNSHIP</div><div><h3>Software Engineer Intern</h3><div class="experience-org">Abhyaz</div><p>Configured and managed Google Cloud resources using Compute Engine and Cloud Storage. Set up virtual machine and storage resources, worked with IAM roles and permissions, explored VPC networking and firewall rules, and reviewed resource configurations and logs while investigating issues.</p></div></article>
+        <article class="experience-item reveal"><div class="experience-date">HANDS-ON LEARNING</div><div><h3>Google Cloud Platform</h3><div class="experience-org">Google Cloud Skills Boost</div><p>Practised creating Compute Engine instances and Cloud Storage buckets; explored IAM access controls, VPC networks, Cloud Run deployment workflows, Cloud SQL connectivity, Cloud Logging and Cloud Monitoring through Google Cloud learning activities.</p><p><a class="project-link" href="https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c" target="_blank" rel="noreferrer">View learning profile ↗</a></p></div></article>
       </div>
     </div></section>
 
-    <section id="education"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">05 / Education & recognition</div><h2>Education and milestones.</h2></div></div>
-      <div class="edu">
-        <article class="card"><div class="project-type">2023 — 2025</div><h3>Master of Computer Applications (MCA)</h3><p>Koneru Lakshmaiah Education Foundation (KLEF)<br>Specialization: Cyber Security</p></article>
-        <article class="card"><div class="project-type">2017 — 2022</div><h3>Bachelor of Science</h3><p>Chaitanya Bharathi Degree College<br>Computer Science</p></article>
-        <article class="card"><div class="project-type">Achievement</div><h3>Top 100 Contributor</h3><p>GirlScript Summer of Code (GSSOC'24).</p></article>
-        <article class="card"><div class="project-type">Cloud learning</div><h3>Cloud Skills Challenges</h3><p>Winner of Google Cloud Skills Boost and Microsoft Azure Cloud Skill Challenges.</p></article>
+    <section class="section" id="education"><div class="wrap">
+      <div class="section-top reveal"><div class="section-index">05 / EDUCATION</div><div><h2 class="section-title">Education & recognition.</h2><p class="section-lead">Academic background and milestones along the way.</p></div></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><div class="meta">2023 — 2025</div><h3>Master of Computer Applications</h3><p>Koneru Lakshmaiah Education Foundation (KLEF)<br>Specialisation: Cyber Security</p></article>
+        <article class="education-card reveal"><div class="meta">2017 — 2022</div><h3>Bachelor of Science — Computer Science</h3><p>Chaitanya Bharathi Degree College</p></article>
+        <article class="education-card reveal"><div class="meta">RECOGNITION</div><h3>Top 100 Contributor</h3><p>GirlScript Summer of Code (GSSOC'24).</p></article>
+        <article class="education-card reveal"><div class="meta">CLOUD CHALLENGES</div><h3>Cloud Skills Challenge Winner</h3><p>Winner of Google Cloud Skills Boost and Microsoft Azure Cloud Skill Challenges.</p></article>
       </div>
     </div></section>
 
-    <section id="contact"><div class="wrap">
-      <div class="contact"><div><div class="eyebrow">06 / Contact</div><h2>Let's build something reliable.</h2><p>Interested in cloud engineering, cloud support and software opportunities.</p></div>
-        <div class="contact-links"><a href="mailto:psairabel143@gmail.com">✉ psairabel143@gmail.com</a><a href="tel:+919703288210">☎ +91 97032 88210</a><a href="https://www.linkedin.com/in/pallasivasai/" target="_blank" rel="noreferrer">↗ LinkedIn</a><a href="https://github.com/pallasivasai" target="_blank" rel="noreferrer">↗ GitHub</a></div>
+    <section class="section" id="contact"><div class="wrap">
+      <div class="contact-panel reveal">
+        <div><div class="eyebrow">06 / CONTACT</div><h2>Have an opportunity<br>or a project in mind?</h2><p>I'm interested in cloud engineering, cloud support and software opportunities.</p></div>
+        <div class="contact-actions"><a href="mailto:psairabel143@gmail.com">psairabel143@gmail.com ↗</a><a href="tel:+919703288210">+91 97032 88210</a><a href="https://www.linkedin.com/in/pallasivasai/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/pallasivasai" target="_blank" rel="noreferrer">GitHub ↗</a></div>
       </div>
     </div></section>
   </main>
-  <footer class="wrap footer"><span>© <span id="year"></span> Palla Siva Sai</span><span>Designed with focus on clarity, craft & cloud.</span><a href="#home">Back to top ↑</a></footer>
-  <script>
-    const menu = document.getElementById('menu');
-    const links = document.getElementById('navlinks');
-    menu.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      menu.setAttribute('aria-expanded', String(open));
-    });
-    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      links.classList.remove('open');
-      menu.setAttribute('aria-expanded', 'false');
-    }));
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <footer class="wrap footer"><span>© <span data-year></span> Palla Siva Sai</span><span>Hyderabad, India</span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
