@@ -54,7 +54,7 @@ Implemented a 1-day payment-reversal window using SQL triggers. If a payment is 
 - Used SQL triggers, stored procedures, transaction validation, and reversal workflows.
 - Applied database concepts including ACID properties and data consistency.
 
-**Project link:** [Explore BankEase](https://saibank.lovable.app/)
+**Project link:** [Sai Bank](https://saibank.lovable.app/)
 
 ### 2. Sai Algorithm — DDoS Attack Detection
 
@@ -64,7 +64,7 @@ A machine-learning project that explores the detection and classification of Dis
 - Evaluated Decision Tree, Random Forest, KNN, SVM, Gradient Boosting, and Neural Network models.
 - Developed a voting-classifier approach for identifying potentially malicious network traffic.
 
-**Source code:** [View NetShield repository](https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks)
+**Source code:** [View Sai ALgorithm repository](https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks)
 
 ---
 
