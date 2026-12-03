@@ -45,9 +45,9 @@ I enjoy understanding how systems work, configuring cloud resources, troubleshoo
 
 ## Selected Projects
 
-### 1. BankEase — Banking Web Application
+### 1. Sai Bank — Banking Web Application
 
-A banking application designed around account management, fund transfers, and transaction tracking, with an emphasis on database consistency and reliable transaction workflows.
+Implemented a 1-day payment-reversal window using SQL triggers. If a payment is reversed, the amount is recovered from the recipient\’s account balance when sufficient funds are available. If the recipient has already withdrawn the funds or the balance is insufficient, the account moves into a negative balance and is automatically frozen. The user cannot make further payments until the balance is restored to zero.
 
 - Designed a relational database containing **10+ tables**.
 - Implemented and tested workflows covering **1,000+ simulated transactions**.
@@ -56,7 +56,7 @@ A banking application designed around account management, fund transfers, and tr
 
 **Project link:** [Explore BankEase](https://saibank.lovable.app/)
 
-### 2. NetShield — DDoS Attack Detection
+### 2. Sai Algorithm — DDoS Attack Detection
 
 A machine-learning project that explores the detection and classification of Distributed Denial-of-Service (DDoS) attacks using network traffic data.
 
