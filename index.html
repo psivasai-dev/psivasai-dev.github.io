@@ -78,7 +78,7 @@
       <div class="project-list">
         <article class="project reveal">
           <div class="project-no">01</div>
-          <div><h3>Sai Bank</h3><p>Developed a banking web application supporting account management, fund transfers and transaction tracking across 1,000+ simulated transactions. Designed a normalized database with 10+ relational tables and implemented SQL triggers, stored procedures, transaction validation and reversal workflows.</p><div class="project-stack"><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Database design</span><span class="chip">ACID transactions</span></div></div>
+          <div><h3>Sai Bank</h3><p>Built a banking application with a configurable payment-reversal window (such as 1 day or another defined period), enforced using SQL triggers. When a payment is reversed, the system recovers the amount from the recipient's available balance; if the funds have already been withdrawn or are insufficient, it records the shortfall as a negative balance and freezes the account. The account remains restricted from making further payments until the outstanding balance is cleared to zero.</p><div class="project-stack"><span class="chip">MySQL</span><span class="chip">SQL Triggers</span><span class="chip">Payment Reversal</span><span class="chip">Negative Balance Handling</span><span class="chip">Account Freeze Logic</span></div></div>
           <a class="project-link" href="https://saibank.lovable.app/" target="_blank" rel="noreferrer">View project <span>↗</span></a>
         </article>
         <article class="project reveal">
