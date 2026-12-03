@@ -110,7 +110,7 @@ Chaitanya Bharathi Degree College · 2017–2022
 
 | Channel | Details |
 |---|---|
-| **Email** | [psairabel143@gmail.com](mailto:psairabel143@gmail.com) |
+| **Email** | [psivasai.dev@gmail.com](mailto:psivasai.dev@gmail.com) |
 | **Phone** | [+91 97032 88210](tel:+919703288210) |
 | **LinkedIn** | [linkedin.com/in/pallasivasai](https://www.linkedin.com/in/pallasivasai/) |
 | **GitHub** | [github.com/psivasai-dev](https://github.com/psivasai-dev) |
